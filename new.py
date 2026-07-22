@@ -1,1 +1,1 @@
-secret_key = '1234567890'
+secret_key = 'REDACTED'
